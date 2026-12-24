@@ -1,0 +1,10 @@
+
+{
+  "name": "devops-lecture08",
+  "version": "1.0.0",
+  "description": "Lecture 08 CI/CD assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
