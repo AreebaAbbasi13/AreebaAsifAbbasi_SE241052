@@ -1,9 +1,8 @@
-
 const http = require('http');
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Hello from Areeba asif Abbasi (PAF RECOMMENDED CANDIDATE) - DevOps Lecture 08 CI/CD Assignment!');
+  res.end('Hello from Areeba Asif Abbasi (PAF RECOMMENDED CANDIDATE) - Updated CI/CD Pipeline!');
 });
 
 server.listen(3000, () => {
