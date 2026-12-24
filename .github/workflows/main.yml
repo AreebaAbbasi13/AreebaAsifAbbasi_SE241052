@@ -1,3 +1,4 @@
+
 name: DevOps CI/CD Pipeline
 
 on:
@@ -26,6 +27,9 @@ jobs:
 
       - name: Test application
         run: node --check app.js
+
+      - name: Confirm checks passed
+        run: echo 'All checks passed!'
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
