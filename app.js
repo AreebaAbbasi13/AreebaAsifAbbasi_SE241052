@@ -2,7 +2,7 @@ const http = require('http');
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Hello from Areeba Asif Abbasi (PAF RECOMMENDED CANDIDATE) - Updated CI/CD Pipeline!');
+  res.end('Asalam o Alikum from Areeba Asif Abbasi (PAF RECOMMENDED CANDIDATE) - Automatic CI/CD Pipeline Test!');
 });
 
 server.listen(3000, () => {
